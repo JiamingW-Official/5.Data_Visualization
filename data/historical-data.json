@@ -19685,7 +19685,7 @@
     "sp500": 7297.490234375,
     "nasdaq": 24129.5,
     "dow": 50774.94140625,
-    "sentiment": -8.24,
+    "sentiment": -7.73,
     "sentimentLabel": "Neutral",
     "changes": {
       "sp500": 1.6,
@@ -19694,5 +19694,21 @@
     },
     "headline": "Major Indices Surge on Strong Market Sentiment",
     "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails. NASDAQ led with +2.31% change."
+  },
+  {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T00:00:00.000Z",
+    "sp500": 7344.72998046875,
+    "nasdaq": 24479.2109375,
+    "dow": 50823.73046875,
+    "sentiment": 6.98,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": 0.65,
+      "nasdaq": 1.45,
+      "dow": 0.1
+    },
+    "headline": "Markets Advance on Positive Trading Day",
+    "summary": "Mildly positive sentiment with modest gains. Market shows steady upward trend. NASDAQ led with +1.45% change."
   }
 ]
