@@ -19710,5 +19710,37 @@
     },
     "headline": "Markets Advance on Positive Trading Day",
     "summary": "Mildly positive sentiment with modest gains. Market shows steady upward trend. NASDAQ led with +1.45% change."
+  },
+  {
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T00:00:00.000Z",
+    "sp500": 7404.2001953125,
+    "nasdaq": 24800.05078125,
+    "dow": 50935.328125,
+    "sentiment": -0.95,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": 0.81,
+      "nasdaq": 1.31,
+      "dow": 0.22
+    },
+    "headline": "Markets Advance on Positive Trading Day",
+    "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails. NASDAQ led with +1.31% change."
+  },
+  {
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T00:00:00.000Z",
+    "sp500": 7410.7998046875,
+    "nasdaq": 24680.904296875,
+    "dow": 51366.08984375,
+    "sentiment": -9.42,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": 0.09,
+      "nasdaq": -0.48,
+      "dow": 0.85
+    },
+    "headline": "Markets Trade Flat Amid Mixed Signals",
+    "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails."
   }
 ]
