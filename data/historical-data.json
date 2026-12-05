@@ -19746,17 +19746,33 @@
   {
     "date": "2026-12-03",
     "timestamp": "2026-12-03T00:00:00.000Z",
-    "sp500": 7389.0498046875,
-    "nasdaq": 24695.4140625,
-    "dow": 51104.23046875,
-    "sentiment": -9.69,
+    "sp500": 7405.97998046875,
+    "nasdaq": 24773.01953125,
+    "dow": 51156.87109375,
+    "sentiment": -2.65,
     "sentimentLabel": "Neutral",
     "changes": {
-      "sp500": -0.16,
-      "nasdaq": 0.03,
-      "dow": -0.3
+      "sp500": 0.06,
+      "nasdaq": 0.34,
+      "dow": -0.2
     },
     "headline": "Markets Trade Flat Amid Mixed Signals",
-    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
+    "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails."
+  },
+  {
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T00:00:00.000Z",
+    "sp500": 7297.06982421875,
+    "nasdaq": 24186.779296875,
+    "dow": 50760.7890625,
+    "sentiment": -14.13,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -1.47,
+      "nasdaq": -2.37,
+      "dow": -0.77
+    },
+    "headline": "Major Indices Fall Sharply Amid Concerns",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness. Dow Jones led with -0.77% change."
   }
 ]
