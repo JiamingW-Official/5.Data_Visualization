@@ -19765,7 +19765,7 @@
     "sp500": 7297.06982421875,
     "nasdaq": 24186.779296875,
     "dow": 50760.7890625,
-    "sentiment": -14.13,
+    "sentiment": -11.51,
     "sentimentLabel": "Neutral",
     "changes": {
       "sp500": -1.47,
@@ -19774,5 +19774,21 @@
     },
     "headline": "Major Indices Fall Sharply Amid Concerns",
     "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness. Dow Jones led with -0.77% change."
+  },
+  {
+    "date": "2026-12-07",
+    "timestamp": "2026-12-07T00:00:00.000Z",
+    "sp500": 7222.5400390625,
+    "nasdaq": 23826.0390625,
+    "dow": 50420.609375,
+    "sentiment": -13.08,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -1.02,
+      "nasdaq": -1.49,
+      "dow": -0.67
+    },
+    "headline": "Markets Decline on Negative Sentiment",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness. Dow Jones led with -0.67% change."
   }
 ]
