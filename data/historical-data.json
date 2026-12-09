@@ -19790,5 +19790,21 @@
     },
     "headline": "Markets Decline on Negative Sentiment",
     "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness. Dow Jones led with -0.67% change."
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "sp500": 7257.080078125,
+    "nasdaq": 24026.10546875,
+    "dow": 50738.80078125,
+    "sentiment": -12.31,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": 0.48,
+      "nasdaq": 0.84,
+      "dow": 0.63
+    },
+    "headline": "Markets Advance on Positive Trading Day",
+    "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails."
   }
 ]
