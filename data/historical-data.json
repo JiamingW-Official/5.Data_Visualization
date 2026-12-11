@@ -19822,5 +19822,21 @@
     },
     "headline": "Markets Trade Flat Amid Mixed Signals",
     "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails."
+  },
+  {
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10T00:00:00.000Z",
+    "sp500": 7046.56982421875,
+    "nasdaq": 23334.33984375,
+    "dow": 49148.58984375,
+    "sentiment": -25.24,
+    "sentimentLabel": "Bearish",
+    "changes": {
+      "sp500": -2.91,
+      "nasdaq": -3.03,
+      "dow": -3.13
+    },
+    "headline": "Major Indices Fall Sharply Amid Concerns",
+    "summary": "Negative sentiment with losses in major indices. Investors show caution. S&P 500 led with -2.91% change."
   }
 ]
