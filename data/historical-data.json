@@ -19854,5 +19854,21 @@
     },
     "headline": "Markets Edge Higher in Cautious Trading",
     "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails. NASDAQ led with +1.09% change."
+  },
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T00:00:00.000Z",
+    "sp500": 6984.580078125,
+    "nasdaq": 23308.75,
+    "dow": 48499.55078125,
+    "sentiment": -17.63,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -1.15,
+      "nasdaq": -1.18,
+      "dow": -1.01
+    },
+    "headline": "Markets Decline on Negative Sentiment",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness. Dow Jones led with -1.01% change."
   }
 ]
