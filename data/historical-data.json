@@ -19870,5 +19870,37 @@
     },
     "headline": "Markets Decline on Negative Sentiment",
     "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness. Dow Jones led with -1.01% change."
+  },
+  {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T00:00:00.000Z",
+    "sp500": 6893.4599609375,
+    "nasdaq": 23106.4296875,
+    "dow": 47713.51171875,
+    "sentiment": -18.55,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -1.3,
+      "nasdaq": -0.87,
+      "dow": -1.62
+    },
+    "headline": "Markets Decline on Negative Sentiment",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness. NASDAQ led with -0.87% change."
+  },
+  {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T00:00:00.000Z",
+    "sp500": 0,
+    "nasdaq": 23448.498046875,
+    "dow": 47916.421875,
+    "sentiment": -13.23,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": null,
+      "nasdaq": 1.48,
+      "dow": 0.43
+    },
+    "headline": "Major Indices Fall Sharply Amid Concerns",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
   }
 ]
