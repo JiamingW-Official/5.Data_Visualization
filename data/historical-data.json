@@ -19907,9 +19907,9 @@
     "date": "2026-12-17",
     "timestamp": "2026-12-17T00:00:00.000Z",
     "sp500": 7196.60009765625,
-    "nasdaq": 24420.17578125,
+    "nasdaq": 24420.1796875,
     "dow": 48973.7890625,
-    "sentiment": 5.12,
+    "sentiment": 7.93,
     "sentimentLabel": "Neutral",
     "changes": {
       "sp500": 3.19,
@@ -19918,5 +19918,21 @@
     },
     "headline": "Major Indices Surge on Strong Market Sentiment",
     "summary": "Mildly positive sentiment with modest gains. Market shows steady upward trend. NASDAQ led with +4.14% change."
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T00:00:00.000Z",
+    "sp500": 7301.330078125,
+    "nasdaq": 24888.1796875,
+    "dow": 49574.62890625,
+    "sentiment": 10.28,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": 1.46,
+      "nasdaq": 1.92,
+      "dow": 1.23
+    },
+    "headline": "Major Indices Surge on Strong Market Sentiment",
+    "summary": "Mildly positive sentiment with modest gains. Market shows steady upward trend. NASDAQ led with +1.92% change."
   }
 ]

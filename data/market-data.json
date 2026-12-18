@@ -1,45 +1,45 @@
 {
-  "timestamp": "2026-12-17T22:21:54.744Z",
-  "date": "2026-12-17",
+  "timestamp": "2026-12-18T22:16:54.530Z",
+  "date": "2026-12-18",
   "sentiment": {
-    "score": 5.12,
+    "score": 10.28,
     "label": "Neutral",
     "indices": {
       "sp500": {
-        "score": 1.59,
+        "score": 7.87,
         "label": "Neutral",
-        "current": 7196.60009765625,
-        "change": 3.19
+        "current": 7301.330078125,
+        "change": 1.46
       },
       "nasdaq": {
-        "score": 11.21,
+        "score": 14.49,
         "label": "Neutral",
-        "current": 24420.17578125,
-        "change": 4.14
+        "current": 24888.1796875,
+        "change": 1.92
       },
       "dow": {
-        "score": 2.25,
+        "score": 8.25,
         "label": "Neutral",
-        "current": 48973.7890625,
-        "change": 2.21
+        "current": 49574.62890625,
+        "change": 1.23
       }
     }
   },
   "indices": {
     "sp500": {
-      "current": 7196.60009765625,
-      "change": 3.19,
-      "changePercent": 3.19
+      "current": 7301.330078125,
+      "change": 1.46,
+      "changePercent": 1.46
     },
     "nasdaq": {
-      "current": 24420.17578125,
-      "change": 4.14,
-      "changePercent": 4.14
+      "current": 24888.1796875,
+      "change": 1.92,
+      "changePercent": 1.92
     },
     "dow": {
-      "current": 48973.7890625,
-      "change": 2.21,
-      "changePercent": 2.21
+      "current": 49574.62890625,
+      "change": 1.23,
+      "changePercent": 1.23
     }
   }
 }
