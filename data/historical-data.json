@@ -19952,19 +19952,51 @@
     "summary": "Mildly positive sentiment with modest gains. Market shows steady upward trend."
   },
   {
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "sp500": 7318.06982421875,
+    "nasdaq": 24745.98046875,
+    "dow": 49781.23046875,
+    "sentiment": -0.65,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -0.42,
+      "nasdaq": -1.08,
+      "dow": -0.04
+    },
+    "headline": "Markets Decline on Negative Sentiment",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness. Dow Jones led with -0.04% change."
+  },
+  {
     "date": "2026-12-23",
     "timestamp": "2026-12-23T00:00:00.000Z",
     "sp500": 7378.43994140625,
-    "nasdaq": 25028.962890625,
+    "nasdaq": 25028.9609375,
     "dow": 50106.4609375,
-    "sentiment": 0.36,
+    "sentiment": 2.68,
     "sentimentLabel": "Neutral",
     "changes": {
-      "sp500": 0.4,
-      "nasdaq": 0.05,
-      "dow": 0.62
+      "sp500": 0.82,
+      "nasdaq": 1.14,
+      "dow": 0.65
     },
-    "headline": "Markets Edge Higher in Cautious Trading",
-    "summary": "Mildly positive sentiment with modest gains. Market shows steady upward trend."
+    "headline": "Markets Advance on Positive Trading Day",
+    "summary": "Mildly positive sentiment with modest gains. Market shows steady upward trend. NASDAQ led with +1.14% change."
+  },
+  {
+    "date": "2026-12-24",
+    "timestamp": "2026-12-24T00:00:00.000Z",
+    "sp500": 7430.93017578125,
+    "nasdaq": 25187.150390625,
+    "dow": 50539.1484375,
+    "sentiment": -3.07,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": 0.71,
+      "nasdaq": 0.63,
+      "dow": 0.86
+    },
+    "headline": "Markets Advance on Positive Trading Day",
+    "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails."
   }
 ]
