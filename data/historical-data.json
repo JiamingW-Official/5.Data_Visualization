@@ -19998,5 +19998,21 @@
     },
     "headline": "Markets Advance on Positive Trading Day",
     "summary": "Mixed market signals: negative sentiment despite some index gains. Uncertainty prevails."
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "sp500": 7418.97021484375,
+    "nasdaq": 25090.630859375,
+    "dow": 50481.921875,
+    "sentiment": -8.56,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -0.16,
+      "nasdaq": -0.38,
+      "dow": -0.11
+    },
+    "headline": "Markets Trade Flat Amid Mixed Signals",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
   }
 ]
