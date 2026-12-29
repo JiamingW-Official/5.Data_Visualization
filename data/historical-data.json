@@ -20005,7 +20005,7 @@
     "sp500": 7418.97021484375,
     "nasdaq": 25090.630859375,
     "dow": 50481.921875,
-    "sentiment": -8.56,
+    "sentiment": -6.83,
     "sentimentLabel": "Neutral",
     "changes": {
       "sp500": -0.16,
@@ -20013,6 +20013,22 @@
       "dow": -0.11
     },
     "headline": "Markets Trade Flat Amid Mixed Signals",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
+  },
+  {
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T00:00:00.000Z",
+    "sp500": 7393.39990234375,
+    "nasdaq": 24936.33203125,
+    "dow": 50455.94140625,
+    "sentiment": -11.12,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -0.34,
+      "nasdaq": -0.61,
+      "dow": -0.05
+    },
+    "headline": "Markets Dip Slightly in Quiet Session",
     "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
   }
 ]
