@@ -20019,9 +20019,9 @@
     "date": "2026-12-29",
     "timestamp": "2026-12-29T00:00:00.000Z",
     "sp500": 7393.39990234375,
-    "nasdaq": 24936.33203125,
+    "nasdaq": 24936.330078125,
     "dow": 50455.94140625,
-    "sentiment": -11.12,
+    "sentiment": -9.1,
     "sentimentLabel": "Neutral",
     "changes": {
       "sp500": -0.34,
@@ -20029,6 +20029,22 @@
       "dow": -0.05
     },
     "headline": "Markets Dip Slightly in Quiet Session",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
+  },
+  {
+    "date": "2026-12-30",
+    "timestamp": "2026-12-30T00:00:00.000Z",
+    "sp500": 7331.43994140625,
+    "nasdaq": 24729.818359375,
+    "dow": 49962.51171875,
+    "sentiment": -13.52,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -0.84,
+      "nasdaq": -0.83,
+      "dow": -0.98
+    },
+    "headline": "Markets Decline on Negative Sentiment",
     "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
   }
 ]
