@@ -20035,14 +20035,30 @@
     "date": "2026-12-30",
     "timestamp": "2026-12-30T00:00:00.000Z",
     "sp500": 7331.43994140625,
-    "nasdaq": 24729.818359375,
+    "nasdaq": 24729.8203125,
     "dow": 49962.51171875,
-    "sentiment": -13.52,
+    "sentiment": -11.24,
     "sentimentLabel": "Neutral",
     "changes": {
       "sp500": -0.84,
       "nasdaq": -0.83,
       "dow": -0.98
+    },
+    "headline": "Markets Decline on Negative Sentiment",
+    "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T00:00:00.000Z",
+    "sp500": 7265.60986328125,
+    "nasdaq": 24493.16796875,
+    "dow": 49520.78125,
+    "sentiment": -16.96,
+    "sentimentLabel": "Neutral",
+    "changes": {
+      "sp500": -0.9,
+      "nasdaq": -0.96,
+      "dow": -0.88
     },
     "headline": "Markets Decline on Negative Sentiment",
     "summary": "Mildly negative sentiment with modest declines. Market shows slight weakness."
