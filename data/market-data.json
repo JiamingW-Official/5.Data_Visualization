@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-31T23:48:32.982Z",
+  "timestamp": "2027-01-01T23:57:01.852Z",
   "date": "2026-12-31",
   "sentiment": {
-    "score": -16.96,
+    "score": -14.33,
     "label": "Neutral",
     "indices": {
       "sp500": {
-        "score": -18.2,
+        "score": -13.09,
         "label": "Neutral",
         "current": 7265.60986328125,
         "change": -0.9
       },
       "nasdaq": {
-        "score": -16.09,
+        "score": -14.41,
         "label": "Neutral",
-        "current": 24493.16796875,
+        "current": 24493.169921875,
         "change": -0.96
       },
       "dow": {
@@ -32,7 +32,7 @@
       "changePercent": -0.9
     },
     "nasdaq": {
-      "current": 24493.16796875,
+      "current": 24493.169921875,
       "change": -0.96,
       "changePercent": -0.96
     },

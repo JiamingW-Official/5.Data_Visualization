@@ -20051,9 +20051,9 @@
     "date": "2026-12-31",
     "timestamp": "2026-12-31T00:00:00.000Z",
     "sp500": 7265.60986328125,
-    "nasdaq": 24493.16796875,
+    "nasdaq": 24493.169921875,
     "dow": 49520.78125,
-    "sentiment": -16.96,
+    "sentiment": -14.33,
     "sentimentLabel": "Neutral",
     "changes": {
       "sp500": -0.9,
